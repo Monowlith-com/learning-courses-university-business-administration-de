@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="title desc">
+<title id="title">Angebot und Nachfrage</title><desc id="desc">Fallende Nachfrage und steigendes Angebot schneiden sich bei Menge 80 und Preis 20.</desc>
+<rect width="920" height="340" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="45" fill="#17252d" font-size="30" text-anchor="start">Angebot und Nachfrage</text>
+<line x1="32" y1="64" x2="888" y2="64" stroke="#aeb8bf" stroke-width="1" />
+<line x1="110" y1="93" x2="110" y2="275" stroke="#314552" stroke-width="2" />
+<line x1="110" y1="275" x2="850" y2="275" stroke="#314552" stroke-width="2" />
+<text x="52" y="86" fill="#17252d" font-size="18" text-anchor="middle">Preis</text>
+<text x="850" y="329" fill="#17252d" font-size="18" text-anchor="middle">Menge</text>
+<line x1="110" y1="275" x2="110" y2="281" stroke="#314552" stroke-width="2" />
+<text x="110" y="299" fill="#17252d" font-size="14" text-anchor="middle">0</text>
+<line x1="230" y1="275" x2="230" y2="281" stroke="#314552" stroke-width="2" />
+<text x="230" y="299" fill="#17252d" font-size="14" text-anchor="middle">20</text>
+<line x1="350" y1="275" x2="350" y2="281" stroke="#314552" stroke-width="2" />
+<text x="350" y="299" fill="#17252d" font-size="14" text-anchor="middle">40</text>
+<line x1="470" y1="275" x2="470" y2="281" stroke="#314552" stroke-width="2" />
+<text x="470" y="299" fill="#17252d" font-size="14" text-anchor="middle">60</text>
+<line x1="590" y1="275" x2="590" y2="281" stroke="#314552" stroke-width="2" />
+<text x="590" y="299" fill="#17252d" font-size="14" text-anchor="middle">80</text>
+<line x1="710" y1="275" x2="710" y2="281" stroke="#314552" stroke-width="2" />
+<text x="710" y="299" fill="#17252d" font-size="14" text-anchor="middle">100</text>
+<line x1="830" y1="275" x2="830" y2="281" stroke="#314552" stroke-width="2" />
+<text x="830" y="299" fill="#17252d" font-size="14" text-anchor="middle">120</text>
+<line x1="105" y1="275.0" x2="110" y2="275.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="279.0" fill="#17252d" font-size="14" text-anchor="end">0</text>
+<line x1="105" y1="244.0" x2="110" y2="244.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="248.0" fill="#17252d" font-size="14" text-anchor="end">10</text>
+<line x1="105" y1="213.0" x2="110" y2="213.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="217.0" fill="#17252d" font-size="14" text-anchor="end">20</text>
+<line x1="105" y1="182.0" x2="110" y2="182.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="186.0" fill="#17252d" font-size="14" text-anchor="end">30</text>
+<line x1="105" y1="151.0" x2="110" y2="151.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="155.0" fill="#17252d" font-size="14" text-anchor="end">40</text>
+<line x1="105" y1="120.0" x2="110" y2="120.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="124.0" fill="#17252d" font-size="14" text-anchor="end">50</text>
+<line x1="105" y1="89.0" x2="110" y2="89.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="93.0" fill="#17252d" font-size="14" text-anchor="end">60</text>
+<line x1="110" y1="89.0" x2="830" y2="275.0" stroke="#235e77" stroke-width="3" />
+<text x="720" y="114" fill="#235e77" font-size="17" text-anchor="middle">Nachfrage</text>
+<line x1="230" y1="275.0" x2="830" y2="171.66666666666666" stroke="#8a4c32" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="830" y="114" fill="#8a4c32" font-size="17" text-anchor="middle">Angebot</text>
+<line x1="590" y1="213.0" x2="590" y2="275" stroke="#566973" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="110" y1="213.0" x2="590" y2="213.0" stroke="#566973" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="590" cy="213.0" r="5" fill="#17252d"/>
+</g></svg>

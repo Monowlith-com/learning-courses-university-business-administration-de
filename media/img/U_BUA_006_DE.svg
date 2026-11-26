@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="title desc">
+<title id="title">Break-even bei 500 Kits</title><desc id="desc">Erlös steigt von null aus stärker als Kosten, die bei 11.000 Euro starten.</desc>
+<rect width="920" height="340" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="45" fill="#17252d" font-size="30" text-anchor="start">Break-even bei 500 Kits</text>
+<line x1="32" y1="64" x2="888" y2="64" stroke="#aeb8bf" stroke-width="1" />
+<line x1="110" y1="93" x2="110" y2="275" stroke="#314552" stroke-width="2" />
+<line x1="110" y1="275" x2="850" y2="275" stroke="#314552" stroke-width="2" />
+<text x="52" y="86" fill="#17252d" font-size="18" text-anchor="middle">Euro</text>
+<text x="850" y="329" fill="#17252d" font-size="18" text-anchor="middle">Stück</text>
+<line x1="110.0" y1="275" x2="110.0" y2="281" stroke="#314552" stroke-width="2" />
+<text x="110.0" y="299" fill="#17252d" font-size="14" text-anchor="middle">0</text>
+<line x1="288.0" y1="275" x2="288.0" y2="281" stroke="#314552" stroke-width="2" />
+<text x="288.0" y="299" fill="#17252d" font-size="14" text-anchor="middle">200</text>
+<line x1="466.0" y1="275" x2="466.0" y2="281" stroke="#314552" stroke-width="2" />
+<text x="466.0" y="299" fill="#17252d" font-size="14" text-anchor="middle">400</text>
+<line x1="555.0" y1="275" x2="555.0" y2="281" stroke="#314552" stroke-width="2" />
+<text x="555.0" y="299" fill="#17252d" font-size="14" text-anchor="middle">500</text>
+<line x1="644.0" y1="275" x2="644.0" y2="281" stroke="#314552" stroke-width="2" />
+<text x="644.0" y="299" fill="#17252d" font-size="14" text-anchor="middle">600</text>
+<line x1="822.0" y1="275" x2="822.0" y2="281" stroke="#314552" stroke-width="2" />
+<text x="822.0" y="299" fill="#17252d" font-size="14" text-anchor="middle">800</text>
+<line x1="105" y1="275.0" x2="110" y2="275.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="279.0" fill="#17252d" font-size="14" text-anchor="end">0</text>
+<line x1="105" y1="233.33333333333334" x2="110" y2="233.33333333333334" stroke="#314552" stroke-width="2" />
+<text x="100" y="237.33333333333334" fill="#17252d" font-size="14" text-anchor="end">10000</text>
+<line x1="105" y1="191.66666666666669" x2="110" y2="191.66666666666669" stroke="#314552" stroke-width="2" />
+<text x="100" y="195.66666666666669" fill="#17252d" font-size="14" text-anchor="end">20000</text>
+<line x1="105" y1="150.0" x2="110" y2="150.0" stroke="#314552" stroke-width="2" />
+<text x="100" y="154.0" fill="#17252d" font-size="14" text-anchor="end">30000</text>
+<line x1="105" y1="108.33333333333334" x2="110" y2="108.33333333333334" stroke="#314552" stroke-width="2" />
+<text x="100" y="112.33333333333334" fill="#17252d" font-size="14" text-anchor="end">40000</text>
+<line x1="110.0" y1="275.0" x2="822.0" y2="108.33333333333334" stroke="#235e77" stroke-width="3" />
+<text x="720" y="114" fill="#235e77" font-size="17" text-anchor="middle">Erlös</text>
+<line x1="110.0" y1="229.16666666666666" x2="822.0" y2="135.83333333333334" stroke="#8a4c32" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="830" y="114" fill="#8a4c32" font-size="17" text-anchor="middle">Gesamtkosten</text>
+<line x1="555.0" y1="170.83333333333331" x2="555.0" y2="275" stroke="#566973" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="110" y1="170.83333333333331" x2="555.0" y2="170.83333333333331" stroke="#566973" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="555.0" cy="170.83333333333331" r="5" fill="#17252d"/>
+</g></svg>

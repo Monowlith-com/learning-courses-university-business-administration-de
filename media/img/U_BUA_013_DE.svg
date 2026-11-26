@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="title desc">
+<title id="title">Differenz-von-Differenzen</title><desc id="desc">Quoten in Prozent: Pilot 14 auf 9, Vergleich 12 auf 10.</desc>
+<rect width="920" height="340" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="45" fill="#17252d" font-size="30" text-anchor="start">Differenz-von-Differenzen</text>
+<line x1="32" y1="64" x2="888" y2="64" stroke="#aeb8bf" stroke-width="1" />
+<line x1="50" y1="240" x2="875" y2="240" stroke="#314552" stroke-width="2" />
+<text x="875" y="93" fill="#17252d" font-size="15" text-anchor="end">%</text>
+<rect x="105.375" y="128.0" width="96" height="112.0" fill="#235e77"/>
+<text x="153.375" y="120.0" fill="#17252d" font-size="19" text-anchor="middle">14</text>
+<text x="153.375" y="296" fill="#17252d" font-size="16" text-anchor="middle">Pilot vorher</text>
+<rect x="306.125" y="168.0" width="96" height="72.0" fill="#235e77"/>
+<text x="354.125" y="160.0" fill="#17252d" font-size="19" text-anchor="middle">9</text>
+<text x="354.125" y="296" fill="#17252d" font-size="16" text-anchor="middle">Pilot nachher</text>
+<rect x="506.875" y="144.0" width="96" height="96.0" fill="#235e77"/>
+<text x="554.875" y="136.0" fill="#17252d" font-size="19" text-anchor="middle">12</text>
+<text x="554.875" y="296" fill="#17252d" font-size="16" text-anchor="middle">Vergleich vorher</text>
+<rect x="707.625" y="160.0" width="96" height="80.0" fill="#235e77"/>
+<text x="755.625" y="152.0" fill="#17252d" font-size="19" text-anchor="middle">10</text>
+<text x="755.625" y="296" fill="#17252d" font-size="16" text-anchor="middle">Vergleich nachher</text>
+</g></svg>

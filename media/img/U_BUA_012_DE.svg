@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img" aria-labelledby="title desc">
+<title id="title">Kasse und Mindestreserve</title><desc id="desc">Balken in Tausend Euro zeigen 19, 7, 5 und die Mindestreserve 8.</desc>
+<rect width="920" height="340" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="45" fill="#17252d" font-size="30" text-anchor="start">Kasse und Mindestreserve</text>
+<line x1="32" y1="64" x2="888" y2="64" stroke="#aeb8bf" stroke-width="1" />
+<line x1="50" y1="240" x2="875" y2="240" stroke="#314552" stroke-width="2" />
+<text x="875" y="93" fill="#17252d" font-size="15" text-anchor="end">k€</text>
+<rect x="105.375" y="128.0" width="96" height="112.0" fill="#235e77"/>
+<text x="153.375" y="120.0" fill="#17252d" font-size="19" text-anchor="middle">19</text>
+<text x="153.375" y="296" fill="#17252d" font-size="16" text-anchor="middle">Vor Kauf</text>
+<rect x="306.125" y="198.73684210526315" width="96" height="41.26315789473685" fill="#235e77"/>
+<text x="354.125" y="190.73684210526315" fill="#17252d" font-size="19" text-anchor="middle">7</text>
+<text x="354.125" y="296" fill="#17252d" font-size="16" text-anchor="middle">Nach Kauf</text>
+<rect x="506.875" y="210.5263157894737" width="96" height="29.4736842105263" fill="#235e77"/>
+<text x="554.875" y="202.5263157894737" fill="#17252d" font-size="19" text-anchor="middle">5</text>
+<text x="554.875" y="296" fill="#17252d" font-size="16" text-anchor="middle">Mit Lagerstress</text>
+<rect x="707.625" y="192.8421052631579" width="96" height="47.15789473684211" fill="#235e77"/>
+<text x="755.625" y="184.8421052631579" fill="#17252d" font-size="19" text-anchor="middle">8</text>
+<text x="755.625" y="296" fill="#17252d" font-size="16" text-anchor="middle">Mindestreserve</text>
+</g></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+<title id="title">Zahlungszeitpunkte</title><desc id="desc">Anfangsauszahlung, zwei Jahreszuflüsse und ein höherer Schlusszufluss.</desc>
+<rect width="920" height="220" fill="#fff"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="45" fill="#17252d" font-size="30" text-anchor="start">Zahlungszeitpunkte</text>
+<line x1="32" y1="64" x2="888" y2="64" stroke="#aeb8bf" stroke-width="1" />
+<rect x="34.0" y="111" width="180.0" height="60" rx="6" fill="#fff" stroke="#617482" stroke-width="2"/>
+<text x="124.0" y="148" fill="#17252d" font-size="17" text-anchor="middle">t₀: −60.000 €</text>
+<line x1="215.0" y1="141" x2="240.0" y2="141" stroke="#314552" stroke-width="2" />
+<path d="M 233.0 136 L 240.0 141 L 233.0 146" fill="none" stroke="#314552" stroke-width="2"/>
+<rect x="247.0" y="111" width="180.0" height="60" rx="6" fill="#fff" stroke="#617482" stroke-width="2"/>
+<text x="337.0" y="148" fill="#17252d" font-size="17" text-anchor="middle">t₁: +24.000 €</text>
+<line x1="428.0" y1="141" x2="453.0" y2="141" stroke="#314552" stroke-width="2" />
+<path d="M 446.0 136 L 453.0 141 L 446.0 146" fill="none" stroke="#314552" stroke-width="2"/>
+<rect x="460.0" y="111" width="180.0" height="60" rx="6" fill="#fff" stroke="#617482" stroke-width="2"/>
+<text x="550.0" y="148" fill="#17252d" font-size="17" text-anchor="middle">t₂: +24.000 €</text>
+<line x1="641.0" y1="141" x2="666.0" y2="141" stroke="#314552" stroke-width="2" />
+<path d="M 659.0 136 L 666.0 141 L 659.0 146" fill="none" stroke="#314552" stroke-width="2"/>
+<rect x="673.0" y="111" width="180.0" height="60" rx="6" fill="#fff" stroke="#617482" stroke-width="2"/>
+<text x="763.0" y="148" fill="#17252d" font-size="17" text-anchor="middle">t₃: +29.000 €</text>
+</g></svg>
